@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","70147","Login using extracted credentials","chromium","2026-01-28","broken","2026-01-28","OrangeHRM Login","tests\Feature\.feature.spec.js","",""
